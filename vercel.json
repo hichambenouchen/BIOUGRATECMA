@@ -4,7 +4,11 @@
   "rewrites": [
     {
       "source": "/souss-annonces",
-      "destination": "/souss-annonces/index.html"
+      "destination": "/souss-annonces.html"
+    },
+    {
+      "source": "/souss-annonces/",
+      "destination": "/souss-annonces.html"
     },
     {
       "source": "/privacy",
