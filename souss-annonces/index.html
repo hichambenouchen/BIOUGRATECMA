@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#063b78">
+<meta name="description" content="طلب حذف حساب وبيانات تطبيق Souss Annonces. Account and data deletion request.">
+<title>Souss Annonces – حذف الحساب | Account deletion</title>
+<style>
+:root{color-scheme:light;--blue:#063b78;--ink:#172033;--muted:#64748b;--line:#e2e8f0;--bg:#f4f7fb}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.75 system-ui,-apple-system,"Segoe UI",Tahoma,Arial,sans-serif}
+header{background:linear-gradient(120deg,#063b78,#0c579d);color:#fff;padding:28px 18px;text-align:center}
+header h1{margin:0 0 6px;font-size:clamp(24px,4vw,34px)}header p{margin:0;color:#e2efff}
+main{max-width:850px;margin:28px auto;padding:0 16px}.panel{background:#fff;border:1px solid var(--line);border-radius:18px;padding:clamp(20px,4vw,34px);box-shadow:0 8px 30px #0f172a0a}
+.langs{display:flex;gap:8px;justify-content:center;flex-wrap:wrap;margin:0 0 22px}.langs button,.action{border:1px solid var(--line);border-radius:10px;padding:9px 15px;background:#fff;color:var(--blue);font:inherit;font-weight:650;cursor:pointer}.langs button[aria-pressed=true],.action.primary{background:var(--blue);border-color:var(--blue);color:#fff}
+h2{font-size:22px;margin:0 0 12px;color:var(--blue)}p{margin:9px 0}.muted{color:var(--muted)}.notice{background:#eff6ff;border-inline-start:4px solid #2874bd;border-radius:10px;padding:13px 15px;margin:18px 0}
+label{display:block;font-weight:650;margin:14px 0 5px}input,textarea{width:100%;padding:12px;border:1px solid #cbd5e1;border-radius:9px;font:inherit;background:#fff;color:var(--ink)}textarea{min-height:95px;resize:vertical}.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}.action{text-decoration:none;display:inline-flex;align-items:center;justify-content:center}.small{font-size:14px}footer{text-align:center;color:var(--muted);padding:24px 12px}a{color:var(--blue)}
+[hidden]{display:none!important}
+</style>
+</head>
+<body>
+<header><h1>Souss Annonces</h1><p>طلب حذف الحساب والبيانات · Account and data deletion · Suppression du compte</p></header>
+<main><section class="panel">
+<nav class="langs" aria-label="Language">
+<button type="button" data-lang="ar" aria-pressed="true">العربية</button><button type="button" data-lang="fr" aria-pressed="false">Français</button><button type="button" data-lang="en" aria-pressed="false">English</button>
+</nav>
+<div data-content="ar">
+<h2>طلب حذف الحساب والبيانات</h2>
+<p>يمكن لمستخدمي تطبيق <strong>Souss Annonces</strong> طلب حذف حسابهم والبيانات الشخصية المرتبطة به عبر إرسال طلب إلى فريق BiougraTec Business.</p>
+<div class="notice">هذه الصفحة مخصصة لتقديم طلب الحذف. إرسال الطلب لا يعني أن الحساب حُذف فوراً؛ سيقوم فريق الدعم بمراجعته والتحقق من ملكية الحساب والتواصل معك عند الحاجة.</div>
+<h2>كيفية تقديم الطلب</h2>
+<p>يرجى تعبئة المعلومات أدناه. لا ترسل كلمة المرور أو أي معلومات سرية. سنستخدم المعلومات المقدمة لتحديد الحساب والتحقق من الطلب.</p>
+</div>
+<div data-content="fr" hidden>
+<h2>Demande de suppression du compte et des données</h2>
+<p>Les utilisateurs de <strong>Souss Annonces</strong> peuvent demander la suppression de leur compte et des données personnelles associées en adressant une demande à l’équipe de BiougraTec Business.</p>
+<div class="notice">Cette page permet de soumettre une demande. L’envoi du formulaire ne supprime pas immédiatement le compte : notre équipe examinera la demande, vérifiera que vous êtes propriétaire du compte et vous contactera si nécessaire.</div>
+<h2>Comment envoyer votre demande</h2>
+<p>Veuillez remplir les champs ci-dessous. N’envoyez jamais votre mot de passe ni d’informations secrètes. Les informations fournies servent à identifier le compte et vérifier la demande.</p>
+</div>
+<div data-content="en" hidden>
+<h2>Request account and data deletion</h2>
+<p>Users of <strong>Souss Annonces</strong> can request deletion of their account and associated personal data by contacting the BiougraTec Business team.</p>
+<div class="notice">This page lets you submit a deletion request. Sending the request does not immediately delete the account. Our support team will review it, verify account ownership, and contact you if needed.</div>
+<h2>How to submit your request</h2>
+<p>Complete the fields below. Do not send your password or other secret information. The details are used to identify the account and verify the request.</p>
+</div>
+<form id="request-form">
+<label for="fullname" data-label="name">الاسم الكامل</label><input id="fullname" name="fullname" autocomplete="name" required>
+<label for="account-email" data-label="email">البريد الإلكتروني المرتبط بالحساب</label><input id="account-email" name="email" type="email" autocomplete="email" required>
+<label for="phone" data-label="phone">رقم الهاتف المرتبط بالحساب (إن وجد)</label><input id="phone" name="phone" type="tel" autocomplete="tel">
+<label for="account-id" data-label="id">معرّف الحساب أو اسم المستخدم (إن وجد)</label><input id="account-id" name="account" autocomplete="off">
+<label for="details" data-label="details">معلومات إضافية (اختياري)</label><textarea id="details" name="details"></textarea>
+<div class="actions"><button class="action primary" type="submit" id="send">إرسال طلب الحذف عبر البريد الإلكتروني</button><button class="action" type="button" id="copy">نسخ نص الطلب</button></div>
+<p class="muted small" id="feedback" role="status" aria-live="polite"></p>
+</form>
+<hr style="border:0;border-top:1px solid var(--line);margin:24px 0">
+<div data-content="ar"><p><strong>البريد المخصص للطلبات:</strong> <a href="mailto:biougratecbusiness@gmail.com">biougratecbusiness@gmail.com</a></p><p class="muted small">قد نحتفظ ببعض المعلومات عندما يكون ذلك ضرورياً للامتثال لالتزام قانوني أو لمعالجة نزاع أو حماية أمن المنصة. لا تتضمن هذه الصفحة وعداً بحذف بيانات يلزم الاحتفاظ بها قانوناً.</p><p><a href="/privacy.html">الاطلاع على سياسة الخصوصية</a></p></div>
+<div data-content="fr" hidden><p><strong>Adresse dédiée :</strong> <a href="mailto:biougratecbusiness@gmail.com">biougratecbusiness@gmail.com</a></p><p class="muted small">Certaines informations peuvent être conservées lorsqu’une obligation légale, un litige ou la sécurité de la plateforme l’exige.</p><p><a href="/privacy.html">Consulter la politique de confidentialité</a></p></div>
+<div data-content="en" hidden><p><strong>Request email:</strong> <a href="mailto:biougratecbusiness@gmail.com">biougratecbusiness@gmail.com</a></p><p class="muted small">Some information may need to be retained where required by law, to resolve disputes, or to protect platform security.</p><p><a href="/privacy.html">Read the privacy policy</a></p></div>
+</section></main>
+<footer>© BiougraTec Business · Souss Annonces</footer>
+<script>
+const translations={
+ar:{dir:"rtl",lang:"ar",name:"الاسم الكامل",email:"البريد الإلكتروني المرتبط بالحساب",phone:"رقم الهاتف المرتبط بالحساب (إن وجد)",id:"معرّف الحساب أو اسم المستخدم (إن وجد)",details:"معلومات إضافية (اختياري)",send:"إرسال طلب الحذف عبر البريد الإلكتروني",copy:"نسخ نص الطلب",copied:"تم نسخ نص الطلب.",copyFail:"تعذر النسخ تلقائياً. يمكنك تحديد النص ونسخه.",required:"يرجى إدخال الاسم والبريد الإلكتروني الصحيح.",subject:"طلب حذف حساب Souss Annonces",body:"أطلب حذف حسابي والبيانات الشخصية المرتبطة به في تطبيق Souss Annonces.\n\nالاسم: {name}\nالبريد المرتبط بالحساب: {email}\nالهاتف: {phone}\nمعرّف الحساب: {id}\nتفاصيل إضافية: {details}\n\nأؤكد أنني صاحب الحساب أو مخول بتقديم هذا الطلب."},
+fr:{dir:"ltr",lang:"fr",name:"Nom complet",email:"Adresse e-mail associée au compte",phone:"Téléphone associé au compte (facultatif)",id:"Identifiant ou nom d’utilisateur (facultatif)",details:"Informations complémentaires (facultatif)",send:"Envoyer la demande par e-mail",copy:"Copier la demande",copied:"Le texte de la demande a été copié.",copyFail:"Copie automatique impossible. Veuillez sélectionner et copier le texte.",required:"Veuillez saisir votre nom et une adresse e-mail valide.",subject:"Demande de suppression du compte Souss Annonces",body:"Je demande la suppression de mon compte et des données personnelles associées dans Souss Annonces.\n\nNom : {name}\nE-mail du compte : {email}\nTéléphone : {phone}\nIdentifiant : {id}\nInformations complémentaires : {details}\n\nJe confirme être titulaire du compte ou autorisé à effectuer cette demande."},
+en:{dir:"ltr",lang:"en",name:"Full name",email:"Email address linked to the account",phone:"Phone number linked to the account (optional)",id:"Account ID or username (optional)",details:"Additional details (optional)",send:"Send deletion request by email",copy:"Copy request text",copied:"Request text copied.",copyFail:"Automatic copying failed. Please select and copy the text.",required:"Please enter your name and a valid email address.",subject:"Souss Annonces account deletion request",body:"I request deletion of my Souss Annonces account and associated personal data.\n\nName: {name}\nAccount email: {email}\nPhone: {phone}\nAccount ID: {id}\nAdditional details: {details}\n\nI confirm that I own this account or am authorized to submit this request."}
+};
+let current="ar";
+function setLanguage(lang){current=lang;const t=translations[lang];document.documentElement.lang=t.lang;document.documentElement.dir=t.dir;document.querySelectorAll("[data-content]").forEach(el=>el.hidden=el.dataset.content!==lang);document.querySelectorAll("[data-lang]").forEach(b=>b.setAttribute("aria-pressed",String(b.dataset.lang===lang)));document.querySelectorAll("[data-label]").forEach(el=>el.textContent=t[el.dataset.label]);document.getElementById("send").textContent=t.send;document.getElementById("copy").textContent=t.copy;document.getElementById("feedback").textContent="";}
+document.querySelectorAll("[data-lang]").forEach(b=>b.addEventListener("click",()=>setLanguage(b.dataset.lang)));
+function requestText(){const t=translations[current],v=id=>document.getElementById(id).value.trim();return t.body.replace("{name}",v("fullname")).replace("{email}",v("account-email")).replace("{phone}",v("phone")).replace("{id}",v("account-id")).replace("{details}",v("details"));}
+document.getElementById("request-form").addEventListener("submit",e=>{e.preventDefault();const f=e.currentTarget;if(!f.reportValidity())return;const t=translations[current];location.href="mailto:biougratecbusiness@gmail.com?subject="+encodeURIComponent(t.subject)+"&body="+encodeURIComponent(requestText());});
+document.getElementById("copy").addEventListener("click",async()=>{const t=translations[current],feedback=document.getElementById("feedback");try{await navigator.clipboard.writeText(requestText());feedback.textContent=t.copied;}catch{feedback.textContent=t.copyFail;}});
+</script>
+</body></html>
