@@ -3,6 +3,14 @@
   "trailingSlash": false,
   "rewrites": [
     {
+      "source": "/souss-annonces",
+      "destination": "/souss-annonces.html"
+    },
+    {
+      "source": "/souss-annonces/",
+      "destination": "/souss-annonces.html"
+    },
+    {
       "source": "/privacy",
       "destination": "/privacy.html"
     }
